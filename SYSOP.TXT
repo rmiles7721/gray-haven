@@ -35,7 +35,7 @@ OPTIONS
 
 SOUND
   A recent SyncTERM plays the five WAV files. They are sent once
-  (about 180 KB) and kept by the caller's SyncTERM. An older SyncTERM gets
+  (about 1.3 MB) and kept by the caller's SyncTERM. An older SyncTERM gets
   simple ANSI music. Other terminals play silently.
   To use your own, put shot.wav, thunder.wav, howl.wav, groan.wav or door.wav
   in a folder named "sounds" beside the .EXE (each under 400 KB).
