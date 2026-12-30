@@ -40,7 +40,7 @@ cargo win32
 The door appears at `target/i686-pc-windows-msvc/release/grayhaven.exe`.
 `cargo test` runs the quick tests, including a robot player that walks every road.
 
-The WAV files in `sounds/` are built into the program. The ones here were made by the `make_sounds` example. The released program has recorded sounds instead; the sites they came from allow them inside a game but not as separate files, so they are not in this repository. A build from this source plays the computer-made ones.
+The WAV files in `sounds/` are built into the program. The ones here were made by the `make_sounds` example. The released program has recorded sounds from free sound sites instead, which are not in this repository. A build from this source plays the computer-made ones.
 
 ## Third-party code
 
