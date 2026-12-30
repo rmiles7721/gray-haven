@@ -44,13 +44,17 @@ INTERBBS SCORES (nothing is sent until you join)
   Best scores can be shared with other boards through the Shadowscope hub,
   https://games.shadowscope.org. It is already set in grayhaven.ini.
   No BBS mail is used. Callers press TAB on the SURVIVORS screen to see them.
-  To join, run this once in the door's folder:
+
+  ALREADY JOINED WITH SS CROSSWORDS? Don't join again; one key serves every
+  game. Copy ibbs.json from its SSXWORD folder into this one. That is all:
+  sharing is already on here, and an approved board needs no new approval.
+
+  Not joined yet? Run this once in the door's folder:
       GRAYHAVEN.EXE --ibbs-join "Your BBS Name" "Your Handle"
   It sends only those two names and saves this board's key as ibbs.json.
   Scores start going out at once and show when the hub's sysop approves you.
-  Tell the hub's sysop (Captain Obvious, Shadowscope BBS) that you joined.
-  Already sending SS Crosswords scores? Copy ibbs.json from its folder instead.
-  One key serves every game; joining again would be refused.
+  Tell the hub's sysop, Captain Obvious, that you joined: leave a message on
+  bbs.shadowscope.com.
   To stop sharing, set   enabled = no   in grayhaven.ini.
   ibbs.json is private. Never post it or pack it with the door.
   Scores go out in the background when a game ends. If the hub is down they

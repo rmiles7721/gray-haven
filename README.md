@@ -16,13 +16,13 @@ Six roads, six safe rooms, and a storm full of zombies, ghouls, werewolves, bats
 
 ## InterBBS scores
 
-Any board can share its scores on the Shadowscope hub, `https://games.shadowscope.org`, which is set up in `grayhaven.ini` already. Join once from the door's folder:
+Any board can share its scores on the Shadowscope hub, `https://games.shadowscope.org`, which is set up in `grayhaven.ini` already. Already joined with SS Crosswords? Copy its `ibbs.json` into this door's folder instead of joining again. One key serves every game. Otherwise, join once from the door's folder:
 
 ```
 GRAYHAVEN.EXE --ibbs-join "Your BBS Name" "Your Handle"
 ```
 
-That saves your board's private key as `ibbs.json`; keep it to yourself. Scores appear on the shared board once the hub's sysop approves you. Nothing is sent from a board that hasn't joined.
+That saves your board's private key as `ibbs.json`; keep it to yourself. Scores appear on the shared board once the hub's sysop approves you, so tell Captain Obvious you joined by leaving a message on bbs.shadowscope.com. Nothing is sent from a board that hasn't joined.
 
 ## More
 
