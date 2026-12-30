@@ -1,0 +1,9 @@
+* text=auto
+*.wav binary
+*.png binary
+*.zip binary
+*.ico binary
+*.bmp binary
+vendor/** -text
+SYSOP.TXT text eol=crlf
+FILE_ID.DIZ text eol=crlf

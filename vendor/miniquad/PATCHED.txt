@@ -1,0 +1,1 @@
+miniquad 0.4.11 (MIT/Apache-2.0) with three small changes in src/native/gl.rs and src/native/windows.rs: 32-bit Windows builds (names and calling convention), and opening in the background when GRAYHAVEN_BACKGROUND is set.

@@ -1,0 +1,19 @@
+# Pushing a tag such as v1.1.0 publishes the packed door in release/ as a test release.
+name: Release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ github.ref_name }}
+      REPO: ${{ github.repository }}
+    steps:
+      - run: |
+          git clone --depth 1 --branch "$TAG" "https://github.com/$REPO.git" src
+          cd src
+          gh release create "$TAG" release/*.zip --repo "$REPO" --prerelease --title "Gray Haven ${TAG#v} (test release)" --notes-file .github/release-notes.md

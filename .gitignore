@@ -1,0 +1,12 @@
+# Built programs, test pictures, saved games: never uploaded.
+/target/
+/shots/
+/data/
+/door/
+*.log
+# A board's private InterBBS key.
+ibbs.json
+key-*.json
+# The InterBBS hub is its owner's, not part of the door.
+/hub/
+*.pdb

@@ -1,0 +1,32 @@
+[package]
+name = "grayhaven"
+version = "1.1.0"
+edition = "2021"
+description = "Gray Haven - a four-gray side-scrolling horror shooter door for telnet BBSes"
+default-run = "grayhaven"
+build = "build.rs"
+
+[dependencies]
+macroquad = { version = "0.4", features = ["audio"] }
+font8x8 = "0.3"
+md5 = "0.7"
+hmac = "0.12"
+sha2 = "0.10"
+serde_json = "1"
+
+[build-dependencies]
+cc = "1"
+embed-resource = "3"
+
+[profile.dev]
+opt-level = 1
+# Keep the folder names (and so the user name) of the building computer out of the program.
+trim-paths = "all"
+
+[profile.release]
+opt-level = 2
+strip = true
+trim-paths = "all"
+
+[patch.crates-io]
+miniquad = { path = "vendor/miniquad" }

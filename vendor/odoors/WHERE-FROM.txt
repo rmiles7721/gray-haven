@@ -1,0 +1,4 @@
+OpenDoors 6.30, unmodified, from
+https://github.com/SynchronetBBS/sbbs/tree/master/src/odoors
+(commit 0fb1f556e1a235254872e04f29c9ceab7cfa7b47).
+Copyright Brian Pirie and contributors. LGPL 2.1 or later: see LICENSE.

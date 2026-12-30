@@ -1,0 +1,7 @@
+# The door that goes on the BBS is a true Win32 (32-bit) program: `cargo win32`.
+# No Visual C++ runtime is needed on the BBS machine.
+[alias]
+win32 = "build --release --target i686-pc-windows-msvc"
+
+[target.'cfg(all(windows, target_env = "msvc"))']
+rustflags = ["-C", "target-feature=+crt-static"]

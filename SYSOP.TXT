@@ -1,0 +1,80 @@
+GRAY HAVEN 1.1                                    a Win32 door, DOOR32.SYS
+==========================================================================
+
+A side-scrolling horror shooter in four grays. Six roads, six safe rooms.
+Built on OpenDoors 6.30.
+
+INSTALL
+  1. Copy this whole folder somewhere the BBS can reach, e.g. C:\DOORS\GRAYHAVN
+  2. Add a door that runs GRAYHAVEN.EXE with the path to DOOR32.SYS.
+     Run the .EXE directly, not from a batch file.
+     Drop file type: DOOR32.SYS. Connection: socket / telnet. ANSI required.
+
+  Mystic BBS      menu command D3 (Exec DOOR32 program), data:
+                      C:\DOORS\GRAYHAVN\GRAYHAVEN.EXE %PDOOR32.SYS
+  Synchronet      SCFG > External Programs > Online Programs
+                      Command Line        GRAYHAVEN.EXE %f
+                      Start-up Directory  C:\DOORS\GRAYHAVN
+                      Native Executable   Yes
+                      I/O Method          Socket
+                      BBS Drop File Type  Door32.sys
+  Others          give GRAYHAVEN.EXE the full path of DOOR32.SYS, or of the
+                  folder that holds it.
+
+  Menu names differ between versions; check your BBS manual if one is missing.
+
+TRY IT WITHOUT A BBS
+  Double-click GRAYHAVEN.EXE        practice window with sound
+  GRAYHAVEN.EXE --host 2323         takes calls on this computer only:
+                                    point SyncTERM at localhost, port 2323
+  GRAYHAVEN.EXE -LOCAL              the OpenDoors local window
+
+OPTIONS
+  -WINDOW   also open the OpenDoors sysop window for each caller, with chat,
+            time and hangup. Without it the door runs unseen.
+
+SOUND
+  A recent SyncTERM plays the five WAV files. They are sent once
+  (about 180 KB) and kept by the caller's SyncTERM. An older SyncTERM gets
+  simple ANSI music. Other terminals play silently.
+  To use your own, put shot.wav, thunder.wav, howl.wav, groan.wav or door.wav
+  in a folder named "sounds" beside the .EXE (each under 400 KB).
+
+INTERBBS SCORES (nothing is sent until you join)
+  Best scores can be shared with other boards through the Shadowscope hub,
+  https://games.shadowscope.org. It is already set in grayhaven.ini.
+  No BBS mail is used. Callers press TAB on the SURVIVORS screen to see them.
+  To join, run this once in the door's folder:
+      GRAYHAVEN.EXE --ibbs-join "Your BBS Name" "Your Handle"
+  It sends only those two names and saves this board's key as ibbs.json.
+  Scores start going out at once and show when the hub's sysop approves you.
+  Tell the hub's sysop (Captain Obvious, Shadowscope BBS) that you joined.
+  Already sending SS Crosswords scores? Copy ibbs.json from its folder instead.
+  One key serves every game; joining again would be refused.
+  To stop sharing, set   enabled = no   in grayhaven.ini.
+  ibbs.json is private. Never post it or pack it with the door.
+  Scores go out in the background when a game ends. If the hub is down they
+  wait and go with a later call, and callers see the last saved copy.
+  GRAYHAVEN.EXE --ibbs-send   sends every caller's best again (for an event).
+  The practice window, -LOCAL and --host calls are never sent.
+  What happened is in data\ibbs.log.
+
+FILES IT MAKES
+  data\scores.txt     the survivors board. Delete it to start over.
+  data\best.txt       each caller's best, and whether the hub has it.
+  data\ibbs-board.json, data\ibbs.log    InterBBS copy and log.
+  data\save-*.txt     one per caller: their last safe room.
+  grayhaven.log       only if something went wrong.
+  Several nodes can play at once.
+
+CALLERS
+  80x24 or larger, CP437 or UTF-8 (found automatically). SyncTERM is best:
+  it also reports held keys, so walking feels like a real game pad.
+  Bright flashes can be turned off under Options > Lightning > SOFT.
+
+LICENCE NOTE
+  OpenDoors is free software under the LGPL (OPENDOORS-LICENSE.TXT). Its
+  source: https://github.com/SynchronetBBS/sbbs/tree/master/src/odoors
+  Gray Haven's own source, which lets you rebuild it with another OpenDoors,
+  is at https://github.com/rmiles7721/gray-haven
+  Other libraries inside the program are listed in THIRD-PARTY.TXT.
